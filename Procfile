@@ -1,2 +1,1 @@
-web: gunicorn FINAL_PGIP_PORTAL.wsgi
-
+web: gunicorn my_project.wsgi
